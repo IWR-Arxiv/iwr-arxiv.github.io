@@ -53,25 +53,35 @@ header h1 {
 }
 
 .venue {
-  font-size: 1rem;
+  font-size: 1.3rem;
   color: var(--accent);
   font-weight: 600;
-  margin-bottom: 8px;
+  margin-top: 20px;
 }
 
 .authors {
-  font-size: 1.05rem;
+  font-size: 1.35rem;
   margin-bottom: 6px;
 }
 
-.authors sup {
-  font-size: 0.7rem;
+.authors span,
+.affiliations span {
+  white-space: nowrap;
+}
+
+.authors sup,
+.affiliations sup {
+  font-size: 0.7em;
+  line-height: 0;
 }
 
 .affiliations {
-  font-size: 0.95rem;
+  font-size: 1.15rem;
   color: var(--muted);
-  margin-bottom: 24px;
+}
+
+.affiliations span {
+  margin: 0 0.6em;
 }
 
 .links {
